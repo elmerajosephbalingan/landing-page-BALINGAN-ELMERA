@@ -1,0 +1,533 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Personal portfolio of Elmera J. Balingan, a Computer Science student.">
+
+    <title>Elmera J. Balingan | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+
+    <header class="site-header">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+
+                <a class="active" href="#home">
+                    <i class="fa-solid fa-house" aria-hidden="true"></i>
+                    Home
+                </a>
+
+                <a href="#skills">
+                    <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    My Skills
+                </a>
+
+                <a href="#projects">
+                    <i class="fa-solid fa-square" aria-hidden="true"></i>
+                    Portfolio
+                </a>
+
+                <a href="#contact">
+                    <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                    Contact
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero container" id="home">
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">
+                    <span class="status-dot"></span>
+                    COMPUTER SCIENCE STUDENT
+                </p>
+
+                <h1>
+                    Hello, I'm<br>
+                    <span>ELMERA J.</span><br>
+                    BALINGAN<span class="accent">!</span>
+                </h1>
+                <p>Personal Portfolio</p>
+
+                <div class="home-about">
+
+                    <h2>
+                        A little <span>about me.</span>
+                    </h2>
+
+                    <p>
+                        A passionate Computer Science student who enjoys
+                        learning how technology works and creating useful,
+                        simple, and meaningful digital experiences.
+                    </p>    
+
+
+                    <a class="text-link" href="#contact">
+                        Get in touch →
+                    </a>
+
+                </div>
+
+                <div class="hero-actions">
+
+                    <a class="button button-primary" href="#projects">
+                        Explore My Work ↗
+                    </a>
+
+                    <a class="button button-outline" href="#skills">
+                        View My Skills
+                    </a>
+
+                </div>
+
+                <div class="hero-meta">
+
+                    <span>CURIOUS MIND</span>
+                    <i aria-hidden="true"></i>
+
+                    <span>CREATIVE THINKER</span>
+                    <i aria-hidden="true"></i>
+
+                    <span>ALWAYS LEARNING</span>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="image-frame">
+
+                    <img src="Assets/business.jpg"
+                         alt="Photo of Elmera J. Balingan">
+
+                </div>
+
+                <div class="floating-note">
+
+                    <span class="note-icon">#</span>
+
+                    <div>
+                        <strong>Learning by doing</strong>
+                        <small>One project at a time</small>
+                    </div>
+
+                </div>
+
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+
+            </div>
+
+            <button class="home-arrow prev"
+                    id="homePrev"
+                    type="button"
+                    aria-label="Previous background">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <button class="home-arrow next"
+                    id="homeNext"
+                    type="button"
+                    aria-label="Next background">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+            <div class="background-dots">
+
+                <button class="bg-dot active"
+                        data-bg="0"
+                        type="button"
+                        aria-label="Show background 1">
+                </button>
+
+                <button class="bg-dot"
+                        data-bg="1"
+                        type="button"
+                        aria-label="Show background 2">
+                </button>
+
+                <button class="bg-dot"
+                        data-bg="2"
+                        type="button"
+                        aria-label="Show background 3">
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="intro-strip">
+
+            <div class="container strip-inner">
+
+                <span>DESIGN</span>
+                <b>✳</b>
+
+                <span>DEVELOPMENT</span>
+                <b>✳</b>
+
+                <span>PROBLEM SOLVING</span>
+                <b>✳</b>
+
+                <span>CONTINUOUS LEARNING</span>
+
+            </div>
+
+        </section>
+
+        <section class="section skills-section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">
+                        02 / WHAT I CAN DO
+                    </p>
+
+                    <h2>
+                        My <span>skills.</span>
+                    </h2>
+
+                    <p class="section-subtitle">
+                        Tap each skill to discover more.
+                    </p>
+
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card"
+                             onclick="toggleSkill(this)">
+
+                        <div class="skill-image">
+
+                            <img src="Assets/skills1.png"
+                                 alt="Coding"
+                                 loading="lazy">
+
+                        </div>
+
+                        <span class="skill-symbol">01</span>
+
+                        <h3>Coding</h3>
+
+                        <p class="skill-description">
+                            Writing and developing simple programs using
+                            programming languages like Python and JavaScript.
+                        </p>
+
+                        <span class="tap-text">
+                            Tap to learn more +
+                        </span>
+
+                    </article>
+
+                    <article class="skill-card"
+                             onclick="toggleSkill(this)">
+
+                        <div class="skill-image">
+
+                            <img src="Assets/skills2.png"
+                                 alt="Designing"
+                                 loading="lazy">
+
+                        </div>
+
+                        <span class="skill-symbol">02</span>
+
+                        <h3>Designing</h3>
+
+                        <p class="skill-description">
+                            Creating creative and visually appealing layouts,
+                            designs, and user interfaces.
+                        </p>
+
+                        <span class="tap-text">
+                            Tap to learn more +
+                        </span>
+
+                    </article>
+
+                    <article class="skill-card"
+                             onclick="toggleSkill(this)">
+
+                        <div class="skill-image">
+
+                            <img src="Assets/skills3.png"
+                                 alt="Editing"
+                                 loading="lazy">
+
+                        </div>
+
+                        <span class="skill-symbol">03</span>
+
+                        <h3>Editing</h3>
+
+                        <p class="skill-description">
+                            Improving photos, videos, and digital content
+                            through editing and creative adjustments.
+                        </p>
+
+                        <span class="tap-text">
+                            Tap to learn more +
+                        </span>
+
+                    </article>
+
+                    <article class="skill-card"
+                             onclick="toggleSkill(this)">
+
+                        <div class="skill-image">
+
+                            <img src="Assets/skills4.png"
+                                 alt="Problem Solving"
+                                 loading="lazy">
+
+                        </div>
+
+                        <span class="skill-symbol">04</span>
+
+                        <h3>Problem Solving</h3>
+
+                        <p class="skill-description">
+                            Analyzing challenges and finding effective
+                            solutions through logical thinking.
+                        </p>
+
+                        <span class="tap-text">
+                            Tap to learn more +
+                        </span>
+
+                    </article>
+
+                    <article class="skill-card"
+                             onclick="toggleSkill(this)">
+
+                        <div class="skill-image">
+
+                            <img src="Assets/skills5.png"
+                                 alt="Communication"
+                                 loading="lazy">
+
+                        </div>
+
+                        <span class="skill-symbol">05</span>
+
+                        <h3>Communication</h3>
+
+                        <p class="skill-description">
+                            Expressing ideas clearly, listening to others,
+                            and working effectively with a team.
+                        </p>
+
+                        <span class="tap-text">
+                            Tap to learn more +
+                        </span>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="section projects-section" id="projects">
+
+            <div class="container">
+
+
+                <div class="portfolio-heading">
+
+                    <p class="eyebrow">
+                        03 / MY RECENT WORK
+                    </p>
+
+                    <h2>
+                        My <span>Portfolio.</span>
+                    </h2>
+
+                    <p class="portfolio-subtitle">
+                        Here are some projects and activities I have worked on
+                        as a student.
+                    </p>
+
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+
+                        <div class="project-icon">
+                            <i class="fa-solid fa-code"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <h3>Web Development</h3>
+
+                        <p>
+                            Creating simple and responsive websites using
+                            HTML, CSS, and JavaScript while learning the
+                            fundamentals of web development.
+                        </p>
+
+                        <span class="project-tag">
+                            WEB / DESIGN
+                        </span>
+
+                    </article>
+
+                    <article class="project-card">
+
+                        <div class="project-icon">
+                            <i class="fa-solid fa-list-ol"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <h3>Programming Projects</h3>
+
+                        <p>
+                            Building beginner-friendly programs while improving
+                            my programming and problem-solving skills using
+                            Python and JavaScript.
+                        </p>
+
+                        <span class="project-tag">
+                            PYTHON / JAVASCRIPT
+                        </span>
+
+                    </article>
+
+
+
+                    <!-- ACADEMIC ACTIVITIES -->
+
+                    <article class="project-card">
+
+                        <div class="project-icon">
+                            <i class="fa-solid fa-star"
+                               aria-hidden="true"></i>
+                        </div>
+
+                        <h3>Academic Activities</h3>
+
+                        <p>
+                            Showcasing school-related activities, assignments,
+                            and learning experiences completed throughout
+                            my academic journey.
+                        </p>
+
+                        <span class="project-tag">
+                            SCHOOL / ACADEMIC
+                        </span>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="contact-section" id="contact">
+
+            <div class="container contact-inner">
+
+                <!-- CONTACT TEXT -->
+
+                <div>
+
+                    <p class="eyebrow">
+                        04 / CONTACT
+                    </p>
+
+                    <h2>
+                        Let's create<br>
+                        <span>something meaningful.</span>
+                    </h2>
+
+                    <p>
+                        Have a question or want to connect?
+                        Send me a message.
+                    </p>
+
+                </div>
+
+
+                <a class="button button-primary"
+                   href="mailto:your-email@example.com">
+
+                    <i class="fa-regular fa-envelope"
+                       aria-hidden="true"></i>
+
+                    Send an Email ↗
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container footer-inner">
+
+            <a class="brand" href="#home">
+                EJB<span>.</span>
+            </a>
+
+            <p>
+                © <span id="year"></span>
+                Elmera J. Balingan. Made with curiosity.
+            </p>
+
+            <a href="#home" class="back-top">
+                Back to top ↑
+            </a>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
